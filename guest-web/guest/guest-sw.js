@@ -3,7 +3,7 @@
  * Cache public static source files, never tokens, API responses or personally
  * addressed invitations. Keep ONE/STUDIO service workers untouched.
  */
-const CACHE='guest-shell-v6-20261022';
+const CACHE='guest-shell-v7-20261221';
 const ROOT=new URL('./',self.location.href);
 const CORE=[
   "index.html",
